@@ -1,19 +1,17 @@
 spring:
   ai:
-    ollama:
-      base-url: http://localhost:11435
-      init:
-        pull-model-strategy: when_missing
-        chat:
-          options:
-            model: mistral
+    openai:
+      api-key: ${OPENAI_API_KEY}
+      chat:
+        options:
+          model: gpt-4o-mini
       embedding:
         options:
-          model: nomic-embed-text
+          model: text-embedding-3-small
     vectorstore:
       pgvector:
         initialize-schema: true
-        dimensions: 768
+        dimensions: 1536
         index-type: hnsw
   docker:
     compose:

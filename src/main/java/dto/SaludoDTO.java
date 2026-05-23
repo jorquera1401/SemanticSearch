@@ -1,4 +1,3 @@
 package dto;
 
-public record SaludoDTO(String nombre, String apellido) {
-}
+public record SaludoDTO(String nombre, String apellido) {}

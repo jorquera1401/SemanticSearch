@@ -2,26 +2,516 @@
   {
     "title": "A Tale of Two Cities",
     "author": "Charles Dickens",
-    "description": "Ambientada durante la Revolución Francesa, esta novela de Charles Dickens explora la vida y el sufrimiento de distintas clases sociales a través de personajes inolvidables: Charles Darnay, un aristócrata que reniega de la opresión de su clase; Lucie Manette, símbolo de compasión y esperanza; el Dr. Alexandre Manette, cuya experiencia en la prisión refleja las heridas personales causadas por la tiranía; y Sydney Carton, cuyo sacrificio final es un acto de redención moral. Dickens alterna escenarios entre París y Londres para contrastar violencia y calma, injusticia y amor. La obra combina intriga, crítica social y gran intensidad emocional, y examina cómo la venganza colectiva puede devorar tanto a inocentes como a culpables, proponiendo al mismo tiempo la posibilidad de transformación personal mediante el amor y la entrega."
+    "description": "Ambientada durante la Revolución Francesa, esta novela de Charles Dickens explora la vida y el sufrimiento de distintas clases sociales a través de personajes inolvidables: Charles Darnay, un aristócrata que reniega de la opresión de su clase; Lucie Manette, símbolo de compasión y esperanza; el Dr. Alexandre Manette, cuya experiencia en la prisión refleja las heridas personales causadas por la tiranía; y Sydney Carton, cuyo sacrificio final es un acto de redención moral. Dickens alterna escenarios entre París y Londres para contrastar violencia y calma, injusticia y amor."
   },
   {
-    "title": "The Little Prince (El Principito)",
+    "title": "El Principito",
     "author": "Antoine de Saint-Exupéry",
-    "description": "Escrita como una fábula poética, 'El Principito' es una obra breve que trasciende edades: bajo la aparente sencillez de un cuento infantil se ocultan reflexiones profundas sobre la soledad, la amistad, el sentido de la vida y la naturaleza humana. La historia sigue a un aviador perdido en el desierto que conoce a un niño venido de otro planeta; a través de sus conversaciones conocemos los viajes del principito por distintos asteroides y las figuras alegóricas que encuentra —el rey, el vanidoso, el bebedor, el hombre de negocios— que satirizan aspectos de la sociedad adulta. Con aforismos memorables y un tono melancólico, la obra recuerda la importancia de ver con el corazón, valorar los lazos afectivos y conservar la mirada curiosa e inocente de la infancia."
+    "description": "Escrita como una fábula poética, 'El Principito' es una obra breve que trasciende edades: bajo la aparente sencillez de un cuento infantil se ocultan reflexiones profundas sobre la soledad, la amistad, el sentido de la vida y la naturaleza humana. La historia sigue a un aviador perdido en el desierto que conoce a un niño venido de otro planeta. Con aforismos memorables y un tono melancólico, la obra recuerda la importancia de ver con el corazón y conservar la mirada curiosa e inocente de la infancia."
   },
   {
-    "title": "The Alchemist (El Alquimista)",
+    "title": "El Alquimista",
     "author": "Paulo Coelho",
-    "description": "Narración alegórica sobre la búsqueda de los sueños, 'El Alquimista' cuenta la travesía del joven pastor andaluz Santiago, quien abandona su vida cotidiana para seguir una repetida visión: encontrar un tesoro junto a las pirámides de Egipto. En su viaje Santiago aprende lecciones espirituales sobre el lenguaje del mundo, la escucha del propio corazón y la 'Leyenda Personal' —la misión vital que cada persona debe perseguir. A lo largo del camino encuentra mentores, enfrenta dudas y descubre que el verdadero aprendizaje está en el proceso de transformación interior, no sólo en el destino. Con un estilo directo y simbólico, Coelho combina misticismo, filosofía práctica y motivación, ofreciendo un relato que ha inspirado a millones a reflexionar sobre propósito, coraje y confianza en el flujo de la vida."
+    "description": "Narración alegórica sobre la búsqueda de los sueños, 'El Alquimista' cuenta la travesía del joven pastor andaluz Santiago, quien abandona su vida cotidiana para seguir una repetida visión: encontrar un tesoro junto a las pirámides de Egipto. En su viaje aprende lecciones espirituales sobre el lenguaje del mundo y la 'Leyenda Personal'. Con un estilo directo y simbólico, Coelho combina misticismo, filosofía práctica y motivación."
   },
   {
-    "title": "Harry Potter and the Philosopher's Stone (Harry Potter y la piedra filosofal)",
+    "title": "Harry Potter y la piedra filosofal",
     "author": "J. K. Rowling",
-    "description": "Primer libro de la saga que convirtió a Harry Potter en un fenómeno global. La historia presenta a Harry, un huérfano que descubre en su undécimo cumpleaños que es un mago y que ha sido aceptado en Hogwarts, la escuela de magia. Entre lecciones, amistades y peligros, Harry empieza a comprender su pasado y la amenaza que representa el oscuro mago Voldemort. Rowling construye un mundo rico en detalles: criaturas fantásticas, castigos escolares, partidos de quidditch y una arquitectura académica que recuerda a los internados británicos, todo impregnado de una mezcla de humor, misterio y temas universales como el valor, la lealtad y la lucha contra el mal. La novela equilibra aventura juvenil con emociones profundas, haciendo atractiva la lectura para niños y adultos."
+    "description": "Primer libro de la saga que convirtió a Harry Potter en un fenómeno global. La historia presenta a Harry, un huérfano que descubre que es un mago y que ha sido aceptado en Hogwarts. Rowling construye un mundo rico en criaturas fantásticas, partidos de quidditch y una arquitectura académica impregnada de humor, misterio y temas universales como el valor, la lealtad y la lucha contra el mal."
   },
   {
-    "title": "And Then There Were None (Y no quedó ninguno)",
+    "title": "Y no quedó ninguno",
     "author": "Agatha Christie",
-    "description": "Considerada una de las novelas de misterio más célebres de Agatha Christie, 'Y no quedó ninguno' plantea una trama claustrofóbica y brillante: diez personas son invitadas a una isla remota por un anfitrión desconocido y, una a una, empiezan a morir en circunstancias que parecen reproducir una vieja rima infantil. A medida que la paranoia crece, los sobrevivientes se enfrentan a la posibilidad de que el asesino sea alguno de ellos mismos. Christie despliega una construcción de suspense impecable, pistas falsas y un ritmo que mantiene la tensión hasta el final; además explora la culpa, la justicia y la fragilidad moral. La resolución, ingeniosa y controversial en su momento, consolidó el libro como un clásico del género policial y un estudio sobre la psicología del miedo."
+    "description": "Considerada una de las novelas de misterio más célebres de Christie: diez personas son invitadas a una isla remota y, una a una, empiezan a morir reproduciendo una vieja rima infantil. Christie despliega una construcción de suspense impecable, pistas falsas y un ritmo que mantiene la tensión hasta el final, explorando la culpa, la justicia y la fragilidad moral."
+  },
+  {
+    "title": "Don Quijote de la Mancha",
+    "author": "Miguel de Cervantes",
+    "description": "Considerada la primera novela moderna, narra las aventuras del hidalgo Alonso Quijano, quien enloquecido por la lectura de libros de caballerías decide convertirse en el caballero andante don Quijote. Acompañado de su fiel escudero Sancho Panza recorre la Mancha enfrentando molinos de viento que confunde con gigantes, rebaños por ejércitos y ventas por castillos. Cervantes entreteje humor, crítica social y una profunda reflexión sobre la realidad y la ilusión, la locura y la cordura."
+  },
+  {
+    "title": "1984",
+    "author": "George Orwell",
+    "description": "Distopía política que describe un futuro totalitario donde el Partido liderado por el Gran Hermano controla todos los aspectos de la vida. Winston Smith trabaja en el Ministerio de la Verdad reescribiendo la historia, pero en secreto alberga pensamientos rebeldes. La novela acuñó términos como 'doblepensar', 'neolengua' y 'Gran Hermano', y sigue siendo una advertencia vigente sobre el autoritarismo, la vigilancia masiva y la manipulación de la verdad."
+  },
+  {
+    "title": "Un mundo feliz",
+    "author": "Aldous Huxley",
+    "description": "Novela distópica ambientada en un futuro donde la humanidad ha sido acondicionada genética y psicológicamente para la felicidad y la estabilidad social. Los ciudadanos se clasifican en castas desde su gestación en fábrica, consumen la droga soma para evitar el malestar y el individualismo es suprimido. Bernard Marx y Helmholtz Watson cuestionan este orden cuando conocen a John, el Salvaje, criado fuera del sistema. Huxley cuestiona qué significa ser humano cuando se eliminan el sufrimiento y la libertad."
+  },
+  {
+    "title": "Crimen y castigo",
+    "author": "Fiódor Dostoievski",
+    "description": "Rodión Raskólnikov, un estudiante pobre de San Petersburgo, comete el asesinato de una prestamista a quien considera un ser inútil, convencido de que los hombres extraordinarios están por encima de la ley ordinaria. La novela explora con profundidad psicológica el tormento interior del protagonista, su culpa, su orgullo y su eventual redención a través del amor y el sufrimiento. Dostoievski crea una obra que es a la vez un thriller psicológico y una meditación filosófica sobre el bien y el mal."
+  },
+  {
+    "title": "Los hermanos Karamazov",
+    "author": "Fiódor Dostoievski",
+    "description": "La última y más ambiciosa novela de Dostoievski sigue a los tres hijos del déspota Fiódor Karamazov: el apasionado Dmitri, el intelectual Iván y el piadoso Aliosha. El asesinato del padre desencadena un drama sobre la culpa, la fe, la libertad y la naturaleza del mal. Considerada una de las obras más ricas de la literatura universal, contiene el célebre capítulo 'El Gran Inquisidor', un debate filosófico sobre la libertad humana y la naturaleza de Cristo."
+  },
+  {
+    "title": "Guerra y paz",
+    "author": "León Tolstói",
+    "description": "Monumental novela histórica que narra la invasión napoleónica de Rusia entre 1805 y 1812 a través de las vidas entrelazadas de centenares de personajes de la aristocracia rusa. Tolstói alterna escenas de batalla épicas con íntimas descripciones de la vida familiar, los salones de San Petersburgo y las dudas existenciales de sus protagonistas: el inquieto Pierre Bezújov, el ambicioso príncipe Andréi Bolkonski y la luminosa Natasha Rostova. Una obra que reflexiona sobre la historia, el libre albedrío y el sentido de la vida."
+  },
+  {
+    "title": "Anna Karénina",
+    "author": "León Tolstói",
+    "description": "La trágica historia de amor entre la aristócrata Anna Karénina y el apuesto oficial Alekséi Vronski sacude los cimientos de la sociedad rusa del siglo XIX. Paralela a esta trama corre la búsqueda de sentido vital del terrateniente Konstantín Lievin. Tolstói pinta con maestría los conflictos entre pasión y deber, libertad individual y normas sociales, fe y razón, construyendo una de las novelas de amor más profundas y dolorosas de la literatura mundial."
+  },
+  {
+    "title": "El gran Gatsby",
+    "author": "F. Scott Fitzgerald",
+    "description": "Narrada por Nick Carraway, la novela retrata la era del jazz en los años veinte a través de Jay Gatsby, un millonario misterioso cuya fortuna ilícita oculta un sueño imposible: recuperar el amor perdido de Daisy Buchanan. Fitzgerald critica el sueño americano, la superficialidad de la clase alta y la ilusión de que el dinero puede comprar la felicidad. La prosa lírica y melancólica del autor convierte esta historia de amor y desengaño en un símbolo de toda una época."
+  },
+  {
+    "title": "Matar a un ruiseñor",
+    "author": "Harper Lee",
+    "description": "Narrada desde la perspectiva de la niña Scout Finch en Alabama durante los años 30, la novela sigue a su padre, el abogado Atticus Finch, mientras defiende a Tom Robinson, un hombre negro acusado injustamente de violar a una mujer blanca. Una obra esencial sobre el racismo, la injusticia y la pérdida de la inocencia, que cuestiona los prejuicios profundamente arraigados en la sociedad sureña americana. Ganó el Premio Pulitzer y es uno de los libros más influyentes del siglo XX."
+  },
+  {
+    "title": "De ratones y hombres",
+    "author": "John Steinbeck",
+    "description": "Novela breve y devastadora sobre la amistad entre George Milton y Lennie Small, dos trabajadores migrantes que sueñan con tener su propio pedazo de tierra durante la Gran Depresión. Lennie, corpulento y de mente simple, es protegido por el listo y cansado George. Steinbeck construye con economía narrativa una historia sobre la soledad, la fragilidad de los sueños y la crueldad del destino, que termina con uno de los finales más desgarradores de la literatura norteamericana."
+  },
+  {
+    "title": "Moby Dick",
+    "author": "Herman Melville",
+    "description": "El capitán Ahab lleva a la tripulación del ballenero Pequod en una obsesiva cacería de la ballena blanca Moby Dick, que le arrancó una pierna en un encuentro anterior. Melville entreteje aventura marítima, filosofía, teología y análisis de la naturaleza humana en una novela densa y polifónica. Ishmael, el narrador, observa cómo la obsesión de Ahab arrastra a todos hacia la destrucción. Una de las grandes alegorías de la lucha del hombre contra el destino y lo desconocido."
+  },
+  {
+    "title": "Orgullo y prejuicio",
+    "author": "Jane Austen",
+    "description": "La señora Bennet está empeñada en casar a sus cinco hijas con hombres ricos. La inteligente y mordaz Elizabeth Bennet choca con el orgulloso Sr. Darcy en un baile, comenzando un duelo de ingenio y malentendidos que esconde una atracción creciente. Austen construye una sátira social brillante sobre las convenciones del matrimonio en la Inglaterra rural del siglo XIX, con un humor sutil y personajes que siguen siendo arquetipos reconocibles de la condición humana."
+  },
+  {
+    "title": "Jane Eyre",
+    "author": "Charlotte Brontë",
+    "description": "Huérfana maltratada, Jane Eyre se convierte en institutriz en Thornfield Hall al servicio del sombrío y enigmático Rochester. Entre ambos surge un amor apasionado que se enfrenta a terribles secretos ocultos en los muros de la mansión. Charlotte Brontë escribió una novela pionera del feminismo antes de que existiera esa palabra: Jane es una heroína que reivindica su dignidad, su independencia y su derecho al amor en igualdad de condiciones."
+  },
+  {
+    "title": "Cumbres borrascosas",
+    "author": "Emily Brontë",
+    "description": "La única novela de Emily Brontë es una historia de amor oscuro y venganza transgeneracional entre Heathcliff, un huérfano gitano recogido por el señor Earnshaw, y Catherine, su hija. Separados por las convenciones de clase, su amor imposible destruye varias generaciones. Brontë crea un paisaje salvaje del norte de Inglaterra que refleja la violencia interior de los personajes, en una obra que desafió todos los convencionalismos de su época y sigue siendo única en la literatura inglesa."
+  },
+  {
+    "title": "Grandes esperanzas",
+    "author": "Charles Dickens",
+    "description": "Pip, un huérfano de clase baja, recibe inesperadamente una fortuna de un misterioso benefactor y comienza a ascender socialmente en la Inglaterra victoriana, mientras sueña con ganarse el amor de la fría y bella Estella, criada para romper corazones por la excéntrica Miss Havisham. Dickens explora con ironía y ternura los peligros del esnobismo, la ilusión de la riqueza y la pregunta de qué es realmente lo que hace a una persona digna y honorable."
+  },
+  {
+    "title": "El conde de Montecristo",
+    "author": "Alexandre Dumas",
+    "description": "Edmond Dantès, un joven marino prometedor, es víctima de una conspiración y encarcelado injustamente en el castillo de If. Tras una increíble fuga y el hallazgo de un inmenso tesoro, regresa transformado en el misterioso conde de Montecristo para llevar a cabo una elaborada venganza contra sus enemigos. Dumas construye una novela de acción, intriga, romance y reflexión moral sobre la justicia, la venganza y la redención que sigue siendo una de las aventuras más adictivas de la literatura universal."
+  },
+  {
+    "title": "Los miserables",
+    "author": "Victor Hugo",
+    "description": "Jean Valjean, condenado a diecinueve años de trabajos forzados por robar un pan, intenta reconstruir su vida mientras es perseguido implacablemente por el inspector Javert. Hugo teje alrededor de esta persecución un vasto fresco de la Francia del siglo XIX: los barrios miserables de París, las barricadas de 1832, el amor de Cosette y Marius. Una de las novelas más ambiciosas de la historia, que pide justicia para los pobres y fe en la capacidad de redención del ser humano."
+  },
+  {
+    "title": "Dune",
+    "author": "Frank Herbert",
+    "description": "En el planeta desértico Arrakis, único lugar del universo donde se produce la Especia, la sustancia más valiosa de la galaxia, Paul Atreides se convierte en líder de los Fremen tras la traición que destruye a su familia. Herbert construye una civilización galáctica compleja con una ecología, política, religión y economía propias. Considerada la obra cumbre de la ciencia ficción, Dune es una meditación sobre el mesianismo, el poder, el ecologismo y el destino de la humanidad."
+  },
+  {
+    "title": "Fundación",
+    "author": "Isaac Asimov",
+    "description": "El matemático Hari Seldon desarrolla la psicohistoria, una ciencia capaz de predecir el futuro de grandes masas humanas, y prevé la caída del Imperio Galáctico seguida de treinta mil años de barbarie. Para reducir ese período a mil años, funda la Fundación en el extremo de la galaxia. Asimov construye una historia épica que abarca siglos, explorando la dinámica del poder, la ciencia como herramienta política y la lucha entre el determinismo histórico y el libre albedrío."
+  },
+  {
+    "title": "Guía del autoestopista galáctico",
+    "author": "Douglas Adams",
+    "description": "Segundos antes de que la Tierra sea demolida para construir una autopista hiperespacial, Arthur Dent es rescatado por su amigo Ford Prefect, en realidad un investigador extraterrestre. Comienza así un viaje absurdo por la galaxia en el que descubrirán que la respuesta a la vida, el universo y todo lo demás es '42'. Adams mezcla humor absurdista británico con crítica filosófica y sátira de la burocracia en una de las comedias de ciencia ficción más originales e influyentes jamás escritas."
+  },
+  {
+    "title": "Fahrenheit 451",
+    "author": "Ray Bradbury",
+    "description": "En un futuro donde los libros están prohibidos y los bomberos los queman en lugar de apagar incendios, Guy Montag comienza a cuestionar el orden establecido tras conocer a la joven y curiosa Clarisse. Bradbury escribió esta novela como una advertencia contra la censura, la cultura del entretenimiento vacío y la superficialidad massmediática. Una historia profética sobre la importancia de la literatura, el pensamiento crítico y la preservación de la memoria colectiva."
+  },
+  {
+    "title": "El juego de Ender",
+    "author": "Orson Scott Card",
+    "description": "Ender Wiggin, un niño genio, es reclutado por el ejército intergaláctico humano para entrenarse en la Escuela de Batalla, donde los futuros comandantes aprenden a combatir a los insectores, una raza alienígena que amenazó la Tierra. Card explora con agudeza la ética de la guerra, la manipulación de los niños por los adultos, la soledad del liderazgo y la empatía hacia el enemigo en una novela que equilibra acción trepidante con profundidad moral."
+  },
+  {
+    "title": "El marciano",
+    "author": "Andy Weir",
+    "description": "Mark Watney queda atrapado solo en Marte tras ser dado por muerto durante una tormenta que obliga a su tripulación a abandonar el planeta. Con suministros para unos meses y sin forma de comunicarse con la Tierra, debe aplicar su ingenio científico para sobrevivir. Weir construye una novela de supervivencia que es también una celebración del método científico, el humor negro y la determinación humana, con cálculos reales que aportan una verosimilitud fascinante."
+  },
+  {
+    "title": "Neuromante",
+    "author": "William Gibson",
+    "description": "Henry Case, un hacker degradado que fue castigado con la incapacidad de conectarse al ciberespacio, recibe una segunda oportunidad de manos de una misteriosa organización que le encarga infiltrarse en el sistema de la inteligencia artificial más poderosa del mundo. Gibson acuñó el término 'ciberespacio' y definió el género cyberpunk con esta novela de ritmo vertiginoso que mezcla noir, tecnología y reflexiones sobre la identidad en la era digital."
+  },
+  {
+    "title": "La mano izquierda de la oscuridad",
+    "author": "Ursula K. Le Guin",
+    "description": "Genly Ai es enviado como embajador solitario al planeta Gethen, cuyos habitantes son andróginos que sólo desarrollan un sexo durante su período de fertilidad mensual. Le Guin construye una meditación profunda sobre el género, la sexualidad, la política y la lealtad a través de la relación entre Genly y el político caído en desgracia Estraven. Una de las novelas de ciencia ficción más importantes del siglo XX por su exploración humanista de la otredad."
+  },
+  {
+    "title": "Solaris",
+    "author": "Stanislaw Lem",
+    "description": "El psicólogo Kris Kelvin llega a la estación científica que orbita el misterioso planeta Solaris, cubierto por un océano que parece ser un organismo pensante. Allí descubre que el océano está materializando recuerdos reprimidos de los científicos, creando copias perfectas de personas de su pasado. Lem construye una novela filosófica sobre los límites del conocimiento humano, la imposibilidad de la comunicación con lo radicalmente diferente y el peso de la memoria y la culpa."
+  },
+  {
+    "title": "El señor de los anillos",
+    "author": "J.R.R. Tolkien",
+    "description": "La trilogía más influyente de la fantasía épica narra la travesía del hobbit Frodo Bolsón para destruir el Anillo Único en las llamas del Monte del Destino, acompañado por la Comunidad del Anillo. Tolkien construyó un mundo completo con historia, idiomas, mitología y geografía propias. Una historia sobre la amistad, el sacrificio, la tentación del poder y la lucha entre el bien y el mal que definió el género de la fantasía moderna."
+  },
+  {
+    "title": "El hobbit",
+    "author": "J.R.R. Tolkien",
+    "description": "Bilbo Bolsón, un hobbit amante de la comodidad, es arrastrado por el mago Gandalf y trece enanos en una aventura para recuperar el tesoro custodiado por el dragón Smaug bajo la Montaña Solitaria. En el camino Bilbo descubre un anillo mágico y sus propios recursos insospechados de valentía e ingenio. Una aventura de iniciación que combina humor, acción y un mundo de fantasía encantador, y que sirve de prólogo al universo de El señor de los anillos."
+  },
+  {
+    "title": "Juego de tronos",
+    "author": "George R.R. Martin",
+    "description": "Primer volumen de la saga 'Canción de hielo y fuego', donde las grandes familias de los Siete Reinos de Poniente luchan por el poder absoluto encarnado en el Trono de Hierro, mientras en el norte crece una amenaza sobrenatural. Martin revolucionó la fantasía épica con personajes moralmente complejos, tramas impredecibles, muertes de protagonistas inesperadas y un mundo con consecuencias realistas para la violencia y el poder. Una obra que deconstruye los arquetipos del género."
+  },
+  {
+    "title": "El nombre del viento",
+    "author": "Patrick Rothfuss",
+    "description": "Kvothe, el legendario mago y músico más famoso del mundo, ahora oculto como tabernero anónimo, acepta narrar su vida al cronista Devan Lochees durante tres días. Rothfuss construye una historia de magia, academia, amor y tragedia narrada con una prosa lírica excepcional. El sistema de magia basado en la comprensión de la 'simpatía', los personajes memorables y la estructura de historia dentro de historia hacen de este libro uno de los debuts más aclamados de la fantasía contemporánea."
+  },
+  {
+    "title": "Dioses americanos",
+    "author": "Neil Gaiman",
+    "description": "Shadow Moon, recién salido de prisión, se convierte en guardaespaldas del misterioso Míster Miércoles, que resulta ser el dios Odín en un viaje por Estados Unidos para reclutar a los viejos dioses traídos por los inmigrantes. Gaiman explora la identidad americana a través de la colisión entre los dioses del pasado y los nuevos dioses de los medios, la tecnología y el dinero. Una road novel mitológica y melancólica sobre la fe, la identidad y lo que los humanos adoran."
+  },
+  {
+    "title": "Buenos presagios",
+    "author": "Terry Pratchett y Neil Gaiman",
+    "description": "El ángel Aziraphale y el demonio Crowley llevan seis mil años conviviendo cómodamente en la Tierra y no quieren que el Apocalipsis lo estropee todo. Por eso trabajan juntos para evitar que el Anticristo cumpla su destino. Pratchett y Gaiman combinan con maestría el humor absurdo, la sátira religiosa y el afecto genuino por los personajes en una novela que cuestiona la naturaleza del bien y el mal con más simpatía que solemnidad."
+  },
+  {
+    "title": "La chica con el tatuaje del dragón",
+    "author": "Stieg Larsson",
+    "description": "El periodista Mikael Blomkvist y la hacker antisocial Lisbeth Salander investigan la desaparición de Harriet Vanger, ocurrida cuarenta años atrás en una isla donde sólo podían estar los miembros de una poderosa familia sueca. Larsson construye un thriller de misterio y denuncia social que expone la violencia contra las mujeres subyacente en la aparentemente igualitaria sociedad escandinava. Lisbeth Salander se convirtió en uno de los personajes femeninos más icónicos de la literatura contemporánea."
+  },
+  {
+    "title": "Perdida",
+    "author": "Gillian Flynn",
+    "description": "El día de su quinto aniversario de bodas, Amy Dunne desaparece y todo apunta a su marido Nick como sospechoso. Flynn alterna la voz de Nick con el diario de Amy, desarmando progresivamente las certezas del lector sobre quién dice la verdad. Un thriller psicológico brillante sobre la performance del matrimonio, la imagen pública y la manipulación narrativa que cuestiona la fiabilidad del narrador y la construcción de la feminidad."
+  },
+  {
+    "title": "El código Da Vinci",
+    "author": "Dan Brown",
+    "description": "El simbologista Robert Langdon es convocado al Louvre tras el asesinato del curador Jacques Saunière, cuyo cadáver yace rodeado de símbolos crípticos. Junto a la criptóloga Sophie Neveu descifra una serie de pistas ocultas en obras de Leonardo Da Vinci que señalan a un secreto que podría sacudir los fundamentos del cristianismo. Brown mezcla arte, historia, religión y acción en un thriller de ritmo vertiginoso que se convirtió en uno de los libros más vendidos del siglo XXI."
+  },
+  {
+    "title": "La paciente silenciosa",
+    "author": "Alex Michaelides",
+    "description": "Alicia Berenson, pintora famosa, dispara cinco tiros a su marido y luego cae en un mutismo absoluto que dura años. El psicoterapeuta Theo Faber está obsesionado con su caso y consigue trabajar en la institución donde ella está recluida para descubrir su secreto. Michaelides construye un thriller psicológico de estructura impecable con giros finales que reconfiguran toda la lectura previa, explorando el trauma, la terapia y la naturaleza de la verdad."
+  },
+  {
+    "title": "Rebeca",
+    "author": "Daphne du Maurier",
+    "description": "Una joven de condición humilde se casa con el aristocrático Maxim de Winter y se instala en Manderley, su imponente mansión inglesa. Pero la sombra de Rebecca, la primera esposa muerta de Maxim, impregna cada rincón de la casa, especialmente a través de la siniestra ama de llaves Mrs. Danvers. Du Maurier crea una atmósfera de suspense gótico y tensión psicológica sobre la identidad, los celos y los secretos que los matrimonios ocultan tras su fachada perfecta."
+  },
+  {
+    "title": "El sabueso de los Baskerville",
+    "author": "Arthur Conan Doyle",
+    "description": "Sherlock Holmes y el doctor Watson investigan la misteriosa muerte del Sir Charles Baskerville, aparentemente causada por un legendario perro diabólico que acecha a la familia desde hace generaciones en los páramos de Dartmoor. Doyle construye su novela más atmosférica y gótica, con una mezcla de misterio, terror y lógica deductiva que culmina en una revelación brillante. El más célebre caso del detective más famoso de la literatura."
+  },
+  {
+    "title": "Asesinato en el Orient Express",
+    "author": "Agatha Christie",
+    "description": "El detective Hércules Poirot viaja en el Orient Express cuando un pasajero es asesinado durante la noche en su compartimento cerrado. Atrapados por la nieve, todos los viajeros son sospechosos. Christie despliega su arte del enigma con maestría, jugando con las expectativas del lector para llegar a una solución inesperada y moralmente ambigua que reflexiona sobre la justicia colectiva y los límites de la ley formal."
+  },
+  {
+    "title": "Los pilares de la Tierra",
+    "author": "Ken Follett",
+    "description": "En la Inglaterra del siglo XII, el maestro constructor Tom Builder sueña con edificar una catedral perfecta mientras las guerras civiles y las intrigas de la Iglesia y la nobleza amenazan su proyecto. Follett entreteje arquitectura medieval, política eclesiástica, violencia y amor en una novela épica de casi mil páginas que atrapa al lector con personajes memorables como el prior Philip, la bruja Ellen y el malvado William Hamleigh."
+  },
+  {
+    "title": "Memorias de una geisha",
+    "author": "Arthur Golden",
+    "description": "Chiyo, una niña pobre de un pueblo pesquero japonés, es vendida a una okiya de Kioto y se convierte en Sayuri, una de las geishas más famosas del Japón de los años treinta y cuarenta. Golden reconstruye el mundo secreto y rigidísimo de las geishas con una prosa lírica y detallada, siguiendo la historia de Sayuri desde su formación hasta los años posteriores a la Segunda Guerra Mundial, en una novela sobre el sacrificio, la belleza ritual y el amor imposible."
+  },
+  {
+    "title": "La ladrona de libros",
+    "author": "Markus Zusak",
+    "description": "Narrada por la Muerte, la historia sigue a Liesel Meminger, una niña que llega a vivir con una familia de acogida en un pueblo alemán durante la Segunda Guerra Mundial. Liesel aprende a leer y encuentra en los libros robados un refugio frente al horror que la rodea. Zusak crea una novela sobre el poder de las palabras, la bondad en tiempos de brutalidad y la complejidad de sobrevivir en la Alemania nazi, con un narrador extraordinariamente singular."
+  },
+  {
+    "title": "Toda la luz que no podemos ver",
+    "author": "Anthony Doerr",
+    "description": "Marie-Laure, una niña ciega en Francia, y Werner, un joven alemán reclutado por los nazis por su talento con las radios, se acercan inexorablemente durante la Segunda Guerra Mundial. Doerr construye una novela de extraordinaria belleza sobre la casualidad, la ciencia, el deber y la humanidad que persiste incluso en la guerra, con una prosa que convierte los detalles sensoriales en pura literatura. Ganó el Premio Pulitzer en 2015."
+  },
+  {
+    "title": "Cometas en el cielo",
+    "author": "Khaled Hosseini",
+    "description": "Amir y Hassan son dos niños en Kabul que crecen juntos a pesar de las diferencias de clase y etnia. Un episodio de cobardía y traición de Amir marca toda su vida adulta y lo perseguirá incluso tras huir de Afganistán invadido por los soviéticos. Hosseini narra con emoción contenida una historia sobre la culpa, la redención y la lealtad, enmarcada en décadas de historia afgana devastada por la guerra y los talibanes."
+  },
+  {
+    "title": "Mil soles espléndidos",
+    "author": "Khaled Hosseini",
+    "description": "Mariam y Laila, dos mujeres afganas de generaciones distintas, se ven unidas por las circunstancias en el mismo hogar violento mientras Afganistán es devastado por décadas de guerra. Hosseini traza con compasión y rigor la historia de la mujer afgana desde los años setenta hasta los talibanes y la invasión americana, creando una novela sobre la resistencia femenina, la amistad entre mujeres y la esperanza que persiste en las condiciones más brutales."
+  },
+  {
+    "title": "La sombra del viento",
+    "author": "Carlos Ruiz Zafón",
+    "description": "Daniel Sempere, hijo de un librero barcelonés, descubre de niño en el Cementerio de los Libros Olvidados una novela de Julián Carax que cambiará su vida. Cuando intenta encontrar más obras del autor, descubre que alguien está destruyendo sistemáticamente todos sus libros. Zafón construye un laberinto literario de misterio, amor y venganza ambientado en la Barcelona de posguerra, con una prosa que celebra el poder de la lectura como refugio y transformación."
+  },
+  {
+    "title": "Cien años de soledad",
+    "author": "Gabriel García Márquez",
+    "description": "La saga de la familia Buendía en el mítico pueblo de Macondo, fundado en la selva colombiana, abarca siete generaciones marcadas por la repetición de nombres, pasiones y destinos. García Márquez mezcla lo extraordinario y lo cotidiano con naturalidad absoluta en la obra cumbre del realismo mágico, donde los muertos conviven con los vivos, llueve flores amarillas y una mujer asciende al cielo mientras tiende la ropa. Una novela total sobre América Latina, la historia, el amor y la soledad."
+  },
+  {
+    "title": "El amor en los tiempos del cólera",
+    "author": "Gabriel García Márquez",
+    "description": "Florentino Ariza espera durante cincuenta y un años, nueve meses y cuatro días para declarar su amor a Fermina Daza, quien optó por casarse con el distinguido doctor Juvenal Urbino. García Márquez celebra el amor tardío y la persistencia del deseo con su prosa más luminosa y sensorial, en una novela que es también un retrato del Caribe colombiano del cambio de siglo y una reflexión sobre el tiempo, el envejecimiento y las formas que adopta el amor a lo largo de una vida."
+  },
+  {
+    "title": "La casa de los espíritus",
+    "author": "Isabel Allende",
+    "description": "La saga de la familia Trueba abarca cuatro generaciones de mujeres en Chile: Clara, la vidente; Blanca, su hija enamorada de un campesino; y Alba, activista política que padece la dictadura. Allende mezcla realismo mágico, historia política latinoamericana y feminismo en una novela coral que honra la memoria, la resistencia y el amor como fuerzas que sobreviven a la violencia política. El debut literario más celebrado de la autora chilena."
+  },
+  {
+    "title": "Ficciones",
+    "author": "Jorge Luis Borges",
+    "description": "Colección de cuentos que incluye algunas de las piezas más influyentes de la literatura del siglo XX: 'La biblioteca de Babel', laberinto infinito de todos los libros posibles; 'El jardín de los senderos que se bifurcan', metáfora del tiempo como multiplicidad; y 'Pierre Menard, autor del Quijote', sobre la autoría y la interpretación. Borges convirtió el cuento fantástico en filosofía y el ensayo en ficción, creando un universo mental único que influyó en la literatura mundial."
+  },
+  {
+    "title": "Pedro Páramo",
+    "author": "Juan Rulfo",
+    "description": "Juan Preciado viaja al pueblo de Comala para encontrar a su padre Pedro Páramo, pero llega a un lugar habitado solo por susurros de muertos. Rulfo construye con una prosa de brevedad poética extrema una novela sobre el poder, el abandono y la muerte en el México posrevolucionario. La estructura fragmentada y no lineal, las voces de los muertos que se entrelazan, la atmósfera de polvo y silencio convirtieron a Pedro Páramo en una obra fundacional de la literatura latinoamericana."
+  },
+  {
+    "title": "Rayuela",
+    "author": "Julio Cortázar",
+    "description": "Horacio Oliveira, un intelectual argentino en París, vive una relación de amor y destrucción con la Maga mientras reflexiona sobre el arte, la filosofía y el sentido de la existencia. Cortázar ofrece al lector dos formas de leer la novela: linealmente o siguiendo un tablero de instrucciones que salta entre capítulos. Una novela experimental que desafía las convenciones narrativas y celebra el jazz, el surrealismo y la búsqueda de un 'kibbutz del deseo' más allá de la razón."
+  },
+  {
+    "title": "La ciudad y los perros",
+    "author": "Mario Vargas Llosa",
+    "description": "En el Colegio Militar Leoncio Prado de Lima, los cadetes sobreviven al autoritarismo institucional con violencia, camaradería y corrupción. Cuando el robo de un examen resulta en la muerte sospechosa de un cadete, el intento de investigar choca contra el código de silencio militar. Vargas Llosa debuta con una novela que denuncia el machismo, la violencia y la hipocresía de las instituciones, con una técnica narrativa innovadora que alterna perspectivas y tiempos."
+  },
+  {
+    "title": "Los detectives salvajes",
+    "author": "Roberto Bolaño",
+    "description": "El joven poeta mexicano Juan García Madero se une al movimiento real visceralista liderado por los enigmáticos Arturo Belano y Ulises Lima. La novela abarca desde el México de los setenta hasta varios continentes, narrada mediante el diario de García Madero y docenas de testimonios de personas que conocieron a Belano y Lima. Bolaño construye una elegía generacional sobre la bohemia literaria, el fracaso, la amistad y la búsqueda imposible de una poeta misteriosa."
+  },
+  {
+    "title": "Sobre héroes y tumbas",
+    "author": "Ernesto Sábato",
+    "description": "Martin del Castillo se enamora de la turbulenta Alejandra Vidal Olmos en el Buenos Aires de los años cincuenta. La novela incluye el célebre 'Informe sobre ciegos', un texto paranoico y visionario donde el personaje Fernando Vidal describe su obsesiva investigación de una secta secreta de ciegos que controla el mundo. Sábato construye una obra laberíntica que combina la novela de amor, el ensayo existencial y el horror sobrenatural en una de las cimas de la literatura argentina."
+  },
+  {
+    "title": "El túnel",
+    "author": "Ernesto Sábato",
+    "description": "El pintor Juan Pablo Castel confiesa desde la cárcel el asesinato de María Iribarne, la única persona que comprendió el significado profundo de un detalle en uno de sus cuadros. Sábato construye con precisión geométrica una novela sobre la incomunicación, los celos y la imposibilidad del amor entre dos seres que se observan desde túneles paralelos que nunca se tocan. Un clásico del existencialismo latinoamericano de lectura vertiginosa."
+  },
+  {
+    "title": "Sapiens: De animales a dioses",
+    "author": "Yuval Noah Harari",
+    "description": "Harari reconstruye la historia de la humanidad desde el surgimiento del Homo sapiens hasta el presente, argumentando que nuestra capacidad única de creer en ficciones colectivas —dinero, naciones, religiones, leyes— es lo que nos permitió cooperar a gran escala y dominar el planeta. Una historia provocadora que cuestiona el progreso, examina la revolución agrícola como posible trampa y reflexiona sobre hacia dónde se dirige una especie que comienza a jugar con la ingeniería genética y la inteligencia artificial."
+  },
+  {
+    "title": "Homo Deus",
+    "author": "Yuval Noah Harari",
+    "description": "Secuela intelectual de Sapiens, Harari proyecta la mirada hacia el futuro: superadas el hambre, la peste y la guerra como amenazas principales, la humanidad ahora aspira a la inmortalidad, la felicidad perpetua y el poder divino. Examina cómo la biotecnología y la inteligencia artificial podrían crear una nueva clase de superhombres y volver obsoleta a la mayor parte de la humanidad, cuestionando qué valores queremos preservar en un mundo posthumano."
+  },
+  {
+    "title": "Pensar rápido, pensar despacio",
+    "author": "Daniel Kahneman",
+    "description": "El psicólogo y Premio Nobel de Economía Daniel Kahneman presenta su teoría de los dos sistemas del pensamiento: el Sistema 1, rápido, intuitivo y emocional, y el Sistema 2, lento, deliberado y lógico. A través de décadas de investigación sobre sesgos cognitivos y heurísticas, Kahneman revela por qué tomamos decisiones irracionales incluso cuando creemos estar siendo completamente racionales, con implicaciones para la economía, la medicina y la vida cotidiana."
+  },
+  {
+    "title": "El poder del ahora",
+    "author": "Eckhart Tolle",
+    "description": "Tolle describe su propia transformación espiritual a los veintinueve años y propone que el sufrimiento humano proviene principalmente de nuestra identificación con el pensamiento y nuestra incapacidad de vivir en el momento presente. Combinando influencias del budismo zen, el misticismo cristiano y el hinduismo, ofrece prácticas para observar los propios pensamientos sin identificarse con ellos, un libro que se convirtió en fenómeno espiritual mundial."
+  },
+  {
+    "title": "El hombre en busca de sentido",
+    "author": "Viktor Frankl",
+    "description": "El psiquiatra vienés Viktor Frankl sobrevivió a Auschwitz y otros tres campos de concentración nazi. En este libro narra sus experiencias en los campos y desarrolla la logoterapia, una forma de psicoterapia basada en la idea de que la principal motivación humana es la búsqueda de sentido. Uno de los libros más influyentes del siglo XX, demuestra que incluso en las condiciones más extremas el ser humano puede elegir su actitud ante el sufrimiento."
+  },
+  {
+    "title": "Meditaciones",
+    "author": "Marco Aurelio",
+    "description": "El diario privado del emperador romano Marco Aurelio, escrito en griego durante sus campañas militares entre 170 y 180 d.C., es uno de los documentos más extraordinarios del pensamiento estoico. Marco Aurelio reflexiona sobre la virtud, el deber, la muerte, la fugacidad del tiempo y cómo mantener la serenidad ante las adversidades del poder. Un libro de uso personal que nunca fue concebido para la publicación y que por eso resulta de una honestidad desarmadora."
+  },
+  {
+    "title": "Más allá del bien y del mal",
+    "author": "Friedrich Nietzsche",
+    "description": "Nietzsche ataca la filosofía occidental, especialmente a Kant y al utilitarismo, criticando sus pretensiones de objetividad y neutralidad moral. Propone que toda filosofía es autobiografía disfrazada de verdad universal y anuncia la necesidad de una transvaloración de todos los valores. Introduce conceptos como la voluntad de poder y la moral de esclavos versus la moral de señores en uno de sus textos más polémicos y sistemáticos."
+  },
+  {
+    "title": "Así habló Zaratustra",
+    "author": "Friedrich Nietzsche",
+    "description": "El profeta Zaratustra baja de su montaña para anunciar al mundo la muerte de Dios y la llegada del Superhombre, un ser que crea sus propios valores más allá del bien y del mal convencionales. Nietzsche escribe en un estilo lírico y aforístico que mezcla la prosa filosófica con la poesía y el relato alegórico. La doctrina del eterno retorno, la voluntad de poder y el amor fati se exponen aquí de la forma más hermosa y provocadora."
+  },
+  {
+    "title": "Los juegos del hambre",
+    "author": "Suzanne Collins",
+    "description": "En la distópica Panem, cada año los doce distritos deben ofrecer dos adolescentes al Capitolio para competir hasta la muerte en los Juegos del Hambre, transmitidos en vivo para entretenimiento de la élite. Katniss Everdeen se ofrece voluntaria para salvar a su hermana menor. Collins construye una crítica al reality television, la desigualdad social y la propaganda política a través de un thriller de acción adictivo que se convirtió en fenómeno generacional."
+  },
+  {
+    "title": "El resplandor",
+    "author": "Stephen King",
+    "description": "Jack Torrance acepta el trabajo de vigilante invernal del Hotel Overlook junto a su familia. Poco a poco, las fuerzas sobrenaturales que habitan el hotel van apoderándose de su mente, mientras su hijo Danny, dotado de una habilidad psíquica llamada 'el resplandor', percibe el peligro creciente. King mezcla terror psicológico con horror sobrenatural en una novela sobre el alcoholismo, la violencia familiar y los demonios interiores que el aislamiento desencadena."
+  },
+  {
+    "title": "It",
+    "author": "Stephen King",
+    "description": "En el pueblo de Derry, Maine, un monstruo que adopta la forma del payaso Pennywise despierta cada veintisiete años para alimentarse del miedo de los niños. El Club de los Perdedores lo enfrenta tanto en su infancia como en su edad adulta. King construye una novela monumental sobre el miedo infantil, la amistad como resistencia, el trauma que persiste en los adultos y la naturaleza del mal encarnado en un ser que se alimenta de las fobias más primarias."
+  },
+  {
+    "title": "La carretera",
+    "author": "Cormac McCarthy",
+    "description": "Un padre y su hijo caminan por un paisaje postapocalíptico devastado, cubierto de cenizas, rumbo al sur en busca de calor. No tienen nombres. Deben sobrevivir al frío, el hambre y los grupos de humanos que han caído en el canibalismo. McCarthy escribe con una prosa despojada y poética que convierte la relación entre padre e hijo en una meditación sobre el amor como único bien en un mundo sin futuro. Ganó el Premio Pulitzer 2007."
+  },
+  {
+    "title": "No es país para viejos",
+    "author": "Cormac McCarthy",
+    "description": "En el Texas de 1980, Llewelyn Moss descubre el rastro de una operación de droga fallida y se apodera del dinero, desencadenando la persecución implacable del asesino a sueldo Anton Chigurh, quien porta una pistola de aire comprimido y una filosofía nihilista sobre el azar y el destino. El sheriff Bell observa cómo el mundo se ha vuelto demasiado violento y extraño para él. McCarthy construye un western filosófico sobre el mal puro y el fin de una era."
+  },
+  {
+    "title": "Come, reza, ama",
+    "author": "Elizabeth Gilbert",
+    "description": "Tras un divorcio doloroso, Elizabeth Gilbert decide pasar un año viajando sola: come en Italia sin culpa, ora en India en un ashram y encuentra el amor en Bali. Una memoria espiritual y gastronómica que combinó el relato de viajes con la autoayuda y el feminismo, generando un fenómeno editorial y cultural que resonó especialmente entre mujeres en momentos de transición vital."
+  },
+  {
+    "title": "Padre rico, padre pobre",
+    "author": "Robert T. Kiyosaki",
+    "description": "Kiyosaki contrasta las enseñanzas financieras de su padre biológico, muy educado pero económicamente pobre, y las de su amigo de infancia Mike, cuyo padre rico construyó un imperio empresarial. Propone que la clave no es trabajar por dinero sino hacer que el dinero trabaje para uno mediante activos, inversiones y el desarrollo de inteligencia financiera. Un libro que cambió la forma de pensar sobre el dinero para millones de personas en todo el mundo."
+  },
+  {
+    "title": "Cómo ganar amigos e influir sobre las personas",
+    "author": "Dale Carnegie",
+    "description": "Publicado en 1936 y uno de los libros de autoayuda más vendidos de la historia, Carnegie ofrece principios prácticos para mejorar las relaciones interpersonales: recordar los nombres de las personas, escuchar genuinamente, hacer sentir a los demás importantes y criticar sin herir. Aunque algunos principios hoy parecen ingenuos o manipuladores, el libro sigue siendo una referencia sobre habilidades sociales y comunicación efectiva en entornos profesionales y personales."
+  },
+  {
+    "title": "Hábitos atómicos",
+    "author": "James Clear",
+    "description": "Clear argumenta que pequeños cambios del uno por ciento, casi imperceptibles a corto plazo, se acumulan en resultados extraordinarios a lo largo del tiempo. Propone un sistema de cuatro leyes para construir buenos hábitos —hacerlos obvios, atractivos, sencillos y satisfactorios— y cuatro leyes inversas para eliminar los malos. Con ejemplos de atletas olímpicos, artistas y empresas, ofrece un marco práctico y respaldado por la ciencia del comportamiento para el cambio personal."
+  },
+  {
+    "title": "El arte de la guerra",
+    "author": "Sun Tzu",
+    "description": "Tratado militar chino escrito en el siglo V a.C. que en trece capítulos breves expone principios sobre estrategia, liderazgo, adaptabilidad y el conocimiento del adversario. Sun Tzu sostiene que el supremo arte de la guerra es someter al enemigo sin combate. Sus máximas han sido aplicadas no sólo en contextos militares sino en los negocios, la política y la gestión de conflictos, convirtiéndolo en uno de los textos más citados e influyentes de la historia."
+  },
+  {
+    "title": "Código limpio",
+    "author": "Robert C. Martin",
+    "description": "El 'Tío Bob' Martin argumenta que escribir código limpio es una cuestión de profesionalismo y respeto hacia los compañeros que leerán ese código en el futuro. Con ejemplos en Java, explica cómo nombrar correctamente variables y funciones, mantener las funciones pequeñas y con una sola responsabilidad, manejar errores de forma elegante y escribir tests que documenten el comportamiento. Un libro fundamental para todo desarrollador que quiera ir más allá de hacer que el código simplemente funcione."
+  },
+  {
+    "title": "El programador pragmático",
+    "author": "Andrew Hunt y David Thomas",
+    "description": "Hunt y Thomas presentan una filosofía del desarrollo de software basada en pragmatismo: los programadores deben ser artesanos que se preocupan por su oficio, aprenden continuamente y no se atan a herramientas o paradigmas específicos. Conceptos como 'software entropy', el principio DRY (Don't Repeat Yourself), la importancia de los tests y la comunicación efectiva siguen siendo fundamentales décadas después de su publicación. Un clásico que todo desarrollador profesional debería leer."
+  },
+  {
+    "title": "Flores para Algernon",
+    "author": "Daniel Keyes",
+    "description": "Charlie Gordon, un hombre con discapacidad intelectual, se somete a una operación experimental que multiplica exponencialmente su inteligencia. A través de sus informes de progreso, Keyes narra con maestría la transformación de Charlie desde su perspectiva inicial ingenua hasta su brillantez posterior y el doloroso reconocimiento de que el proceso es reversible. Una meditación sobre la inteligencia, la condición humana, la empatía y lo que perdemos al ganar capacidades que nos alejan de los demás."
+  },
+  {
+    "title": "Sangre meridiana",
+    "author": "Cormac McCarthy",
+    "description": "En la frontera entre México y Estados Unidos en los años 1840, el Chico, un adolescente anónimo, se une a una banda de mercenarios pagados por el gobierno mexicano para coleccionar cabelleras apaches. La figura del Juez Holden, un ser sobrenatural y omnisciente que encarna la violencia como fuerza cósmica, domina la novela. McCarthy escribe con una violencia bíblica y una prosa de belleza perturbadora en lo que muchos consideran la gran novela americana del siglo XX."
+  },
+  {
+    "title": "El nombre de la rosa",
+    "author": "Umberto Eco",
+    "description": "En una abadía medieval italiana, el monje franciscano Guillermo de Baskerville y su novicio Adso de Melk investigan una serie de muertes misteriosas que parecen seguir el patrón del Apocalipsis. La investigación lleva a la biblioteca laberíntica del monasterio y a un manuscrito prohibido de Aristóteles. Eco mezcla novela policial, historia medieval, semiótica y filosofía en una obra densa y fascinante que es a la vez un homenaje y una deconstrucción de los géneros narrativos."
+  },
+  {
+    "title": "El perfume",
+    "author": "Patrick Süskind",
+    "description": "Jean-Baptiste Grenouille nace en el París del siglo XVIII sin olor corporal propio pero con un sentido del olfato prodigioso. Obsesionado con capturar el aroma perfecto, se convierte en aprendiz de perfumero y acaba cometiendo asesinatos para obtener la esencia de mujeres jóvenes. Süskind construye una novela sobre el genio y la monstruosidad, el poder de los sentidos y la peligrosa búsqueda de la perfección absoluta en un mundo que rige sus relaciones sociales por el olfato."
+  },
+  {
+    "title": "El médico",
+    "author": "Noah Gordon",
+    "description": "Rob J. Cole, huérfano en la Inglaterra del siglo XI, aprende el oficio de médico itinerante y descubre que debe viajar hasta Persia para estudiar con los grandes maestros de la medicina árabe, especialmente con Ibn Sina (Avicena). Gordon construye una novela histórica monumental sobre la transmisión del conocimiento médico a través de las culturas, las diferencias entre el mundo cristiano y el islámico, y la pasión por curar que trasciende todas las barreras."
+  },
+  {
+    "title": "El psicoanalista",
+    "author": "John Katzenbach",
+    "description": "El psiquiatra Frederick Starks recibe una carta anónima que le anuncia que tiene quince días para adivinar quién le escribe o su familia y él morirán. Katzenbach construye un thriller psicológico de gran tensión sobre el conocimiento humano, la terapia como arma y la fragilidad de la identidad profesional cuando la persona que mejor debería leer a los demás se convierte en víctima de una mente que lo supera."
+  },
+  {
+    "title": "Beloved",
+    "author": "Toni Morrison",
+    "description": "Sethe, una esclava fugitiva en Ohio tras la Guerra Civil, vive atormentada por el fantasma de su hija muerta, a quien mató para salvarla de volver a la esclavitud. Morrison construye una novela sobre el trauma generacional de la esclavitud, la maternidad extrema y la memoria que no puede ni debe olvidarse. Ganó el Premio Pulitzer en 1988 y fue determinante para que Morrison recibiera el Nobel de Literatura, siendo considerada una de las grandes novelas americanas del siglo XX."
+  },
+  {
+    "title": "La insoportable levedad del ser",
+    "author": "Milan Kundera",
+    "description": "Tomáš, cirujano en Praga, mantiene una vida sentimental fragmentada entre su amor por la frágil Tereza y su libertad erótica con Sabina, mientras la invasión soviética de Checoslovaquia los empuja al exilio. Kundera entreteje filosofía, política y amor en una novela que medita sobre el peso de las decisiones, la imposibilidad de repetir la vida y la diferencia entre quienes cargan el sentido como un peso y quienes viven la levedad de no comprometerse con nada."
+  },
+  {
+    "title": "El extranjero",
+    "author": "Albert Camus",
+    "description": "Meursault, un argelino francés, mata a un árabe en una playa de Argel casi sin razón aparente y enfrenta el juicio no tanto por el crimen sino por su indiferencia ante la muerte de su madre. Camus construye la novela del absurdo por excelencia: un hombre que no puede o no quiere representar las emociones que la sociedad espera de él y que descubre en la víspera de su ejecución una extraña felicidad en la aceptación del sin sentido del universo."
+  },
+  {
+    "title": "La metamorfosis",
+    "author": "Franz Kafka",
+    "description": "Gregorio Samsa se despierta una mañana convertido en un enorme insecto. Kafka narra la reacción de la familia ante esta transformación: el horror inicial, la incomodidad creciente, la gradual deshumanización de quien ya no puede ser útil económicamente. En pocas páginas, Kafka condensa una meditación sobre la alienación, la identidad, el trabajo como definición del ser humano y la crueldad con la que tratamos a quienes ya no encajan en el rol que les asignamos."
+  },
+  {
+    "title": "El proceso",
+    "author": "Franz Kafka",
+    "description": "Josef K. es arrestado una mañana sin que nadie le explique de qué se le acusa. A lo largo de la novela intenta navegar un sistema judicial absurdo, laberíntico e impenetrable que parece diseñado para hacer imposible la defensa. Kafka convirtió su pesadilla burocrática en una de las obras más influyentes del siglo XX, acuñando el adjetivo 'kafkiano' para describir situaciones de absurdo institucional donde el individuo se enfrenta impotente a fuerzas que no comprende ni puede controlar."
+  },
+  {
+    "title": "Tokio Blues (Noruegian Wood)",
+    "author": "Haruki Murakami",
+    "description": "Toru Watanabe recuerda su juventud en el Tokio de finales de los sesenta: su amor por la bella y frágil Naoko, marcada por una tragedia, y la vitalidad de la estudiante Midori. Murakami construye una novela de iniciación melancólica sobre la pérdida, el duelo y los años universitarios como umbral entre la infancia y la vida adulta, con una banda sonora de Beatles y jazz que impregna cada escena de nostalgia y deseo."
+  },
+  {
+    "title": "Kafka en la orilla",
+    "author": "Haruki Murakami",
+    "description": "Dos historias se alternan: la de Kafka Tamura, un adolescente que huye de casa para escapar de una profecía edípica, y la del anciano Nakata, quien puede hablar con los gatos pero ha perdido la capacidad de leer. Murakami teje una novela que mezcla realismo mágico japonés con referencias literarias y musicales, construyendo un laberinto simbólico sobre la identidad, el inconsciente y los mundos paralelos que coexisten bajo la superficie de lo cotidiano."
+  },
+  {
+    "title": "El gran Lebowski",
+    "author": "Joel y Ethan Coen",
+    "description": "Jeff Lebowski, alias 'El Nota', un vagabundo angelino amante de los bolos y los White Russians, es confundido con un millonario homónimo y arrastrado a una trama de secuestro, nihilistas alemanes, artistas de performance y alfombras. Los hermanos Coen construyeron una comedia noir posmoderna que es a la vez homenaje al género detective chandleriano y exploración del nihilismo versus el activismo casual, con un protagonista que no quiere hacer nada pero acaba en el centro de todo."
+  },
+  {
+    "title": "Los pilares del mundo",
+    "author": "Ken Follett",
+    "description": "Secuela de 'Los pilares de la Tierra', ambientada en el siglo XIV durante la epidemia de Peste Negra. Merthin, un brillante arquitecto, y Caris, una joven de ideas avanzadas sobre la medicina, protagonizan una historia de amor que se desarrolla mientras la plaga devasta Europa. Follett reconstruye con rigor histórico la respuesta medieval ante la enfermedad, las tensiones entre la medicina empírica y la fe religiosa, y los intentos de reformas sociales en el seno de la Iglesia."
+  },
+  {
+    "title": "El retrato de Dorian Gray",
+    "author": "Oscar Wilde",
+    "description": "El bello e inocente Dorian Gray desea que su retrato envejezca en su lugar mientras él permanece joven. El deseo se cumple, y Dorian se abandona a una vida de hedonismo y corrupción moral sin que su apariencia lo refleje, mientras el cuadro acumula toda la fealdad de sus pecados. Wilde construye una novela sobre la vanidad, el doppelgänger, la corrupción de la belleza y el dandismo como filosofía de vida, con diálogos brillantes llenos de aforismos que son quintaesencia del wit victoriano."
+  },
+  {
+    "title": "Frankenstein",
+    "author": "Mary Shelley",
+    "description": "El científico Victor Frankenstein, obsesionado con los secretos de la vida, crea un ser a partir de partes de cadáveres y le infunde vida, pero horrorizado por su creación lo abandona. La criatura, inteligente y sensible pero rechazada por todos, exige a su creador que le haga una compañera. Shelley escribió a los diecinueve años la novela que inventó la ciencia ficción, planteando preguntas sobre la responsabilidad científica, la alienación y lo que nos hace humanos."
+  },
+  {
+    "title": "Drácula",
+    "author": "Bram Stoker",
+    "description": "El abogado Jonathan Harker viaja a Transilvania para ayudar al conde Drácula a comprar una propiedad en Inglaterra, pero descubre que su anfitrión es un vampiro que planea llevar su maldición a Londres. Narrada mediante diarios, cartas y recortes de periódico, Stoker construye un thriller gótico sobre la amenaza de lo primitivo y lo foráneo sobre la civilización victoriana, con la figura del vampiro como metáfora del erotismo reprimido y la inversión de los valores burgueses."
+  },
+  {
+    "title": "El guardián entre el centeno",
+    "author": "J.D. Salinger",
+    "description": "Holden Caulfield, expulsado de su colegio privado, vaga durante tres días por Nueva York antes de enfrentarse a su familia. Narrado en primera persona con una voz adolescente rabiosa e iconoclasta, el protagonista critica la hipocresía y la 'falsedad' de los adultos mientras oculta su propia fragilidad. Una novela de iniciación que se convirtió en la biblia de la adolescencia rebelde y en uno de los libros más censurados y a la vez más leídos de la literatura norteamericana."
+  },
+  {
+    "title": "Lolita",
+    "author": "Vladimir Nabokov",
+    "description": "Humbert Humbert, un académico europeo con atracción patológica hacia las 'nínfulas', escribe sus memorias desde la cárcel narrando su obsesión por Dolores Haze, a quien llama Lolita. Nabokov construye una novela perturbadora de excepcional calidad literaria: el horror del abuso es narrado por un seductor retórico que justifica lo injustificable con una prosa deslumbrante. Un estudio sobre la peligrosa capacidad del lenguaje bello para encubrir la monstruosidad moral."
+  },
+  {
+    "title": "La conjura de los necios",
+    "author": "John Kennedy Toole",
+    "description": "Ignatius J. Reilly, un hombre de treinta años con una enorme barriga y una visión medievalista del mundo, vive con su madre en Nueva Orleans y se ve obligado a trabajar en varios empleos desastrosos mientras escribe su obra filosófica maestra. Toole construyó una comedia tragicómica sobre el inadaptado brillante frente a una sociedad mediocre. Publicada póstumamente gracias a su madre, ganó el Premio Pulitzer en 1981 y se convirtió en obra de culto."
+  },
+  {
+    "title": "El mundo de Sofía",
+    "author": "Jostein Gaarder",
+    "description": "Sofía Amundsen, una adolescente noruega, comienza a recibir misteriosas cartas que le formulan preguntas filosóficas fundamentales. A través de su correspondencia con el filósofo Alberto Knox, Gaarder hace un recorrido accesible por la historia de la filosofía occidental desde los presocráticos hasta Sartre. Una novela que funciona simultáneamente como introducción a la filosofía y como thriller metafísico sobre la naturaleza de la realidad y la identidad."
   }
 ]
