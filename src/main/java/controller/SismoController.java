@@ -37,7 +37,7 @@ public class SismoController {
     List<String> fechas = sismos.stream().map(SismoDTO::fecha).toList();
     Set<String> existing = sismoRepository.findExistingFechas(fechas);
 
-      sismos.stream()
+    sismos.stream()
         .filter(s -> !existing.contains(s.fecha()))
         .forEach(sismoRepository::insertSismo);
 
