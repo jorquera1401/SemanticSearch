@@ -21,7 +21,8 @@ public class BookInsertController {
   final VectorStore store;
   final ObjectMapper objectMapper;
 
-  public BookInsertController(VectorStore vectorStore, List<BookDTO> books, ObjectMapper objectMapper) {
+  public BookInsertController(
+      VectorStore vectorStore, List<BookDTO> books, ObjectMapper objectMapper) {
     this.store = vectorStore;
     this.books = books;
     this.objectMapper = objectMapper;
